@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://127.0.0.1:8000',
+  baseURL: 'http://15.135.172.207:8000',
 });
 
 // 모든 요청을 가로채서 토큰을 붙여줌
