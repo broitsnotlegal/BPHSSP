@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-atrxvg8#h%c2)&ow7b=#81tqx7xpwk5250x(do_k#$j3^zhl$)
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['localhost', '127.0.0.1', '15.135.172.207']
+ALLOWED_HOSTS = ['localhost', '127.0.0.1', '15.135.172.207', 'bpgg.kr','www.bpgg.kr']
 
 
 # Application definition
@@ -149,3 +149,5 @@ CORS_ALLOW_HEADERS = [
     'authorization',
     'content-type',
 ]
+SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+SECURE_SSL_REDIRECT = True  # http로 들어오면 강제로 https로 전환
