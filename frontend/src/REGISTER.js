@@ -13,7 +13,7 @@ function Register() {
   const handleRegister = async (e) => {
     e.preventDefault();
     try {
-      await axios.post('http://15.135.172.207:8000/api/register/', formData);
+      await axios.post('/api/register/', formData);
       alert('회원가입 성공! 로그인 페이지로 이동합니다.');
       window.location.href = '/login'; // 가입 후 로그인 페이지로
     } catch (error) {
