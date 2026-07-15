@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://bpgg.kr/api', // 실제 서버 주소로 변경
+  baseURL: 'https://bpgg.kr', // 실제 서버 주소로 변경
 });
 
 // 모든 요청을 가로채서 토큰을 붙여줌
